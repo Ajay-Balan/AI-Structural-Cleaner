@@ -1,0 +1,18 @@
+# Ignore virtual environments
+bluetooth_env/
+venv/
+env/
+
+# Ignore PyInstaller build folders
+build/
+dist/
+*.spec
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore raw datasets
+*.las
+*.ply
+*.pcd
