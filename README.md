@@ -1,6 +1,6 @@
-====================================================================
+
 AI STRUCTURAL CLEANER - PRO EDITION (SINGLE SCREEN)
-====================================================================
+
 
 Overview
 --------
@@ -28,7 +28,7 @@ How to Use
 2. Click "1. UPLOAD RAW .LAS" to load your scan.
 3. (Optional) Adjust the Cleaning Parameters in the left sidebar based on site density.
 4. Click "2. RUN AI CLEANING" to autonomously remove the floor and workers.
-5. Click "🗑️ TOGGLE DELETE MODE" to turn on the interactive lasso. Click and drag boxes over any remaining noise to delete them. Click the button again or press 'D' to return to camera rotation.
+5. Click "TOGGLE DELETE MODE" to turn on the interactive lasso. Click and drag boxes over any remaining noise to delete them. Click the button again or press 'D' to return to camera rotation.
 6. Click "3. EXPORT CLEANED FILE" to save the final result for Revit or CloudCompare.
 
 Keyboard Shortcuts
